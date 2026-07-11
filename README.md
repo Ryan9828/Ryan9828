@@ -10,7 +10,7 @@ Final-year Data Science & Decisions student at UNSW, currently a Quantitative Ri
 - **[ShelfSense](https://github.com/Ryan9828/ShelfSense)** — a retail recommender built on real H&M data, redesigned after collaborative filtering lost a proper offline A/B test to the popularity baseline. [Try the storefront demo](https://shelfsense-xwdd99njvxbzscfj5ankjk.streamlit.app/).
 - **[Fraud-Detection-Project](https://github.com/Ryan9828/Fraud-Detection-Project)** — LSTM fraud detection over transaction sequences, threshold tuned on dollar cost, deployed as a FastAPI service on AWS.
 - **[Toxicity-Bias-Audit](https://github.com/Ryan9828/Toxicity-Bias-Audit)** — fairness audit of toxicity classifiers on the Jigsaw dataset, with the bias metric implemented from scratch and mitigation results tested for significance.
-- **[Loan_project](https://github.com/Ryan9828/Loan_project)** — what actually drives defaults and volume in 30M+ LendingClub applications, with SARIMAX forecasting and a Tableau dashboard.
+- **[Loan_project](https://github.com/Ryan9828/Loan_project)** — what actually drives defaults and volume in ~30M LendingClub applications, with SARIMAX forecasting and a Tableau dashboard.
 
 ## Get in touch
 
